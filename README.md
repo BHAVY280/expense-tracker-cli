@@ -9,17 +9,17 @@
 
 🎬 See It In Action
 
-  Enter an expense amount (or type 'quit' to stop): 100
-  Added: 100.0 | Total Spent: 100.0
-  
-  Enter an expense amount (or type 'quit' to stop): 50
-  Added: 50.0 | Total Spent: 150.0
-  
-  Enter an expense amount (or type 'quit' to stop): quit
+     Enter an expense amount (or type 'quit' to stop): 100
+    Added: 100.0 | Total Spent: 100.0
+    
+    Enter an expense amount (or type 'quit' to stop): 50
+    Added: 50.0 | Total Spent: 150.0
+    
+    Enter an expense amount (or type 'quit' to stop): quit
 
 ----->> Summary 
-  Total Transactions: 2
-  Total Spent: 150.0
+      Total Transactions: 2
+      Total Spent: 150.0
 
 
 ⚙️ How It Works
