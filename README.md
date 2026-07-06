@@ -24,7 +24,11 @@
 
 ⚙️ How It Works
 
-  StepWhat Happens1️⃣You type an amount2️⃣It gets added to your running total3️⃣Type letters or negative numbers? It politely refuses 🚫4️⃣Type quit → get a clean     summary of everything spent
+  StepWhat Happens
+   1️⃣You type an amount
+   2️⃣It gets added to your running total
+   3️⃣Type letters or negative numbers? It politely refuses 🚫
+   4️⃣Type quit → get a clean summary of everything spent
 
 
 🚀 Run It Yourself
